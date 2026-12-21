@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luciano Grosso | Ingeniero en Informática · Full Stack e IA</title>
+  <meta name="description" content="Portfolio de Luciano Grosso, Ingeniero en Informática. Desarrollo full stack, agentes de IA, automatización y sistemas de gestión a medida. Yerba Buena, Tucumán, Argentina.">
+  <meta name="author" content="Luciano Grosso">
+  <meta name="theme-color" content="#121212">
+
+  <!-- Open Graph / redes -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luciano Grosso">
+  <meta property="og:title" content="Luciano Grosso | Ingeniero en Informática · Full Stack e IA">
+  <meta property="og:description" content="Desarrollo full stack, agentes de IA, automatización y sistemas de gestión a medida.">
+  <meta property="og:url" content="https://lucianogrosso13.github.io/">
+  <meta property="og:image" content="https://lucianogrosso13.github.io/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Foto de Luciano Grosso junto a su nombre y título: Ingeniero en Informática">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://lucianogrosso13.github.io/assets/images/og-image.png">
+
+  <link rel="canonical" href="https://lucianogrosso13.github.io/">
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./assets/images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png">
+  <link rel="preload" href="./assets/fonts/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+  <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- Íconos (Feather Icons, MIT). Se usan con <use>. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+      <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="lang-switch" role="group" aria-label="Idioma / Language" data-i18n-attrs="aria-label=lang_group">
+    <button type="button" data-lang="es" aria-pressed="true" lang="es" title="Español">ES</button>
+    <button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
+  </div>
+
+  <main id="contenido">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/foto.jpg" alt="Retrato de Luciano Grosso" data-i18n-attrs="alt=photo_alt" width="150" height="150">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Luciano Grosso">Luciano Grosso</h1>
+          <p class="title" data-i18n="role">Ingeniero en Informática</p>
+        </div>
+
+        <button class="info_more-btn" type="button" data-sidebar-btn aria-expanded="false" aria-controls="sidebar-more">
+          <span data-i18n="show_contacts">Ver contacto</span>
+          <svg class="i" aria-hidden="true"><use href="#i-chevron"/></svg>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more" id="sidebar-more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+            <div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:lucianogp29@gmail.com" class="contact-link">lucianogp29@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/luciano-grosso13/" class="contact-link" target="_blank" rel="noopener noreferrer">luciano-grosso13</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title">GitHub</p>
+              <a href="https://github.com/LucianoGrosso13" class="contact-link" target="_blank" rel="noopener noreferrer">LucianoGrosso13</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title" data-i18n="location">Ubicación</p>
+              <address data-i18n="location_value">Yerba Buena, Tucumán, Argentina</address>
+            </div>
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <a class="btn" href="./assets/CV_Luciano_Grosso.pdf" download>
+          <svg class="i" aria-hidden="true"><use href="#i-download"/></svg>
+          <span data-i18n="download_cv">Descargar CV</span>
+        </a>
+
+      </div>
+
+    </aside>
+
+
+    <div class="main-content">
+
+      <!-- NAVBAR -->
+      <nav class="navbar" aria-label="Secciones" data-i18n-attrs="aria-label=nav_label">
+        <ul class="navbar-list">
+          <li class="navbar-item"><button type="button" class="navbar-link active" data-nav-link="about" aria-current="page" data-i18n="nav_about">Sobre mí</button></li>
+          <li class="navbar-item"><button type="button" class="navbar-link" data-nav-link="experience" data-i18n="nav_experience">Experiencia</button></li>
+          <li class="navbar-item"><button type="button" class="navbar-link" data-nav-link="projects" data-i18n="nav_projects">Proyectos</button></li>
+          <li class="navbar-item"><button type="button" class="navbar-link" data-nav-link="skills" data-i18n="nav_skills">Habilidades</button></li>
+          <li class="navbar-item"><button type="button" class="navbar-link" data-nav-link="contact" data-i18n="nav_contact">Contacto</button></li>
+        </ul>
+      </nav>
+
+
+      <!-- SOBRE MÍ -->
+      <article class="about active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title" data-i18n="about_title">Sobre mí</h2>
+        </header>
+
+        <section class="about-text">
+          <p data-i18n="about_p1">Soy Ingeniero en Informática (UNSTA) y tengo experiencia construyendo software a medida y soluciones con inteligencia artificial en una empresa real. Me enfoco en entender el problema del negocio, detectar lo manual o ineficiente y resolverlo con sistemas, agentes de IA y automatizaciones.</p>
+          <p data-i18n="about_p2">Diseñé y desarrollé el ERP de una empresa minero-industrial. Soy proactivo y autónomo, y tengo mucha práctica trabajando junto a agentes de IA.</p>
+        </section>
+
+        <div class="about-cta">
+          <a class="btn" href="./assets/CV_Luciano_Grosso.pdf" download>
+            <svg class="i" aria-hidden="true"><use href="#i-download"/></svg>
+            <span data-i18n="download_cv">Descargar CV</span>
+          </a>
+        </div>
+
+        <section class="service">
+
+          <h3 class="h3 service-title" data-i18n="what_i_do">Qué hago</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-icon-box"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title" data-i18n="svc1_t">Desarrollo full stack</h4>
+                <p class="service-item-text" data-i18n="svc1_d">Construyo aplicaciones web de punta a punta: React, Next.js y TypeScript en el frontend; Node.js, Python y PostgreSQL en el backend y los datos.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box"><svg class="i" aria-hidden="true"><use href="#i-cpu"/></svg></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title" data-i18n="svc2_t">Agentes de IA y automatización</h4>
+                <p class="service-item-text" data-i18n="svc2_d">Desarrollo agentes con Claude y Gemini que leen documentos, los cruzan con la información del negocio y aprenden de las correcciones. Automatizo avisos y tareas repetitivas.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title" data-i18n="svc3_t">Sistemas de gestión a medida</h4>
+                <p class="service-item-text" data-i18n="svc3_d">Relevo los procesos y reemplazo planillas y sistemas aislados por una sola plataforma: compras, stock, contabilidad con facturación ARCA y trazabilidad por rol.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box"><svg class="i" aria-hidden="true"><use href="#i-server"/></svg></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title" data-i18n="svc4_t">Infraestructura</h4>
+                <p class="service-item-text" data-i18n="svc4_d">Despliego en VPS Linux con Docker y Coolify, y también en Vercel. Me ocupo de dominios y DNS en Cloudflare, y de backups y restauración de PostgreSQL.</p>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+      <!-- EXPERIENCIA -->
+      <article class="resume" data-page="experience">
+
+        <header>
+          <h2 class="h2 article-title" data-i18n="exp_title">Experiencia</h2>
+        </header>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg></div>
+            <h3 class="h3" data-i18n="exp_work">Trayectoria</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title" data-i18n="job_t">Analista de Sistemas y Automatización — Control Andina S.A.S.</h4>
+              <span data-i18n="job_d">Dic 2025 – Presente</span>
+              <p class="timeline-text" data-i18n="job_p">Relevé los procesos de planta y obra, y diseñé y desarrollé yo solo el <b>ERP web a medida</b> de esta empresa minero-industrial.</p>
+              <ul>
+                <li data-i18n="job_b1">Desplegué <b>agentes de IA (Claude y Gemini) en uso diario</b> para compras y obra: leen cotizaciones y facturas en PDF o foto, las cruzan con la orden de compra, aprenden de las correcciones y controlan su costo por modelo.</li>
+                <li data-i18n="job_b2">Reemplacé sistemas aislados, planillas Excel, pedidos por WhatsApp y asistencia por pendrive con <b>una sola plataforma</b>: compras, stock, contabilidad con facturación ARCA y fichadas automáticas, con trazabilidad por rol.</li>
+                <li data-i18n="job_b3">Automaticé avisos diarios de vencimientos, calendario impositivo y tipo de cambio BNA; migré los datos de los sistemas anteriores y el correo de 20 usuarios a Google Workspace, con QA/QC y manuales por rol.</li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></div>
+            <h3 class="h3" data-i18n="edu_title">Formación</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title" data-i18n="edu1_t">Ingeniero en Informática — Universidad del Norte Santo Tomás de Aquino (UNSTA)</h4>
+              <span>2022 – 2026</span>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title" data-i18n="edu2_t">AI Coding Crash Course — Matt Pocock (AI Hero)</h4>
+              <span>2026</span>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg></div>
+            <h3 class="h3" data-i18n="lang_title">Idiomas</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title" data-i18n="lang1_t">Español</h4>
+              <span data-i18n="lang1_d">Nativo</span>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title" data-i18n="lang2_t">Inglés</h4>
+              <span data-i18n="lang2_d">Avanzado (Cambridge FCE, B2)</span>
+              <p class="timeline-text" data-i18n="lang2_p">Con experiencia en Nueva Zelanda (4 meses) y en EE. UU. (3 meses).</p>
+            </li>
+          </ol>
+        </section>
+
+      </article>
+
+
+      <!-- PROYECTOS -->
+      <article class="portfolio" data-page="projects">
+
+        <header>
+          <h2 class="h2 article-title" data-i18n="proj_title">Proyectos</h2>
+        </header>
+
+        <ul class="project-list">
+
+          <li class="project-item">
+            <div class="project-card">
+              <div class="project-art art-erp" aria-hidden="true"><svg class="i"><use href="#i-box"/></svg></div>
+              <div class="project-body">
+                <p class="project-category" data-i18n="p1_c">Control Andina · 2025 – Presente</p>
+                <h3 class="project-title" data-i18n="p1_t">ERP web a medida</h3>
+                <p class="project-text" data-i18n="p1_d">Plataforma única que reemplazó sistemas aislados, planillas, pedidos por WhatsApp y asistencia por pendrive: compras, stock, contabilidad con facturación ARCA y fichadas automáticas, con trazabilidad por rol. Incluye agentes de IA que leen cotizaciones y facturas y las cruzan con la orden de compra.</p>
+                <ul class="tag-list small">
+                  <li class="tag">Claude</li>
+                  <li class="tag">Gemini</li>
+                  <li class="tag">ARCA</li>
+                  <li class="tag">Google Workspace</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="project-item">
+            <div class="project-card">
+              <div class="project-art art-suki" aria-hidden="true"><svg class="i"><use href="#i-bag"/></svg></div>
+              <div class="project-body">
+                <p class="project-category" data-i18n="p2_c">Freelance, para un cliente · 2026</p>
+                <h3 class="project-title" data-i18n="p2_t">Suki Sushi — sistema de gestión gastronómica</h3>
+                <p class="project-text" data-i18n="p2_d">Desarrollé a medida la plataforma del local: pedidos desde caja, celular y tienda web propia con MercadoPago y PedidosYa; cocina en tiempo real con alertas de demora, comandas, facturación ARCA y cierre de caja. Suma stock, recetas con costo real, lectura de facturas con IA y margen por canal.</p>
+                <ul class="tag-list small">
+                  <li class="tag">MercadoPago</li>
+                  <li class="tag">PedidosYa</li>
+                  <li class="tag">ARCA</li>
+                  <li class="tag" data-i18n="p2_tag">Tiempo real</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="project-item">
+            <div class="project-card">
+              <div class="project-art art-vishing" aria-hidden="true"><svg class="i"><use href="#i-shield"/></svg></div>
+              <div class="project-body">
+                <p class="project-category" data-i18n="p3_c">Proyecto Final Integrador, UNSTA · 2026</p>
+                <h3 class="project-title" data-i18n="p3_t">Detección local e incremental de vishing en español</h3>
+                <p class="project-text" data-i18n="p3_d">Detector de estafas telefónicas que corre dentro del teléfono, sin mandar audio ni texto a ningún servidor. Un reconocedor de voz transcribe la llamada mientras ocurre y, cada vez que habla quien llama, un modelo de lenguaje chico evalúa el riesgo y avisa, con el motivo, antes de que la persona dicte una clave o transfiera. Trabajo en equipo de 4.</p>
+                <ul class="tag-list small">
+                  <li class="tag">Parakeet</li>
+                  <li class="tag">Gemma 4</li>
+                  <li class="tag" data-i18n="p3_tag">Modelos locales</li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+
+      </article>
+
+
+      <!-- HABILIDADES -->
+      <article class="skills-page" data-page="skills">
+
+        <header>
+          <h2 class="h2 article-title" data-i18n="skills_title">Habilidades</h2>
+        </header>
+
+        <div class="skills-card skill-group">
+          <h3 class="h4" data-i18n="sk1_t">Ingeniería con agentes de IA</h3>
+          <ul class="tag-list">
+            <li class="tag">Claude Code</li>
+            <li class="tag">Codex</li>
+            <li class="tag">Gemini</li>
+            <li class="tag">Devin</li>
+            <li class="tag" data-i18n="sk1_a">Agentes de programación en paralelo</li>
+            <li class="tag" data-i18n="sk1_b">Planificación</li>
+            <li class="tag" data-i18n="sk1_c">Revisión cruzada entre modelos</li>
+            <li class="tag">QA/QC</li>
+          </ul>
+        </div>
+
+        <div class="skills-card skill-group">
+          <h3 class="h4" data-i18n="sk2_t">IA aplicada</h3>
+          <ul class="tag-list">
+            <li class="tag" data-i18n="sk2_a">API de Claude</li>
+            <li class="tag" data-i18n="sk2_b">API de Gemini</li>
+            <li class="tag" data-i18n="sk2_c">Agentes de extracción de documentos</li>
+            <li class="tag" data-i18n="sk2_d">Modelos locales</li>
+            <li class="tag">Gemma</li>
+            <li class="tag">Parakeet</li>
+          </ul>
+        </div>
+
+        <div class="skills-card skill-group">
+          <h3 class="h4">Frontend</h3>
+          <ul class="tag-list">
+            <li class="tag">React</li>
+            <li class="tag">Next.js (App Router)</li>
+            <li class="tag">TypeScript</li>
+            <li class="tag">Tailwind CSS</li>
+            <li class="tag">TanStack Query</li>
+            <li class="tag">React Hook Form + Zod</li>
+          </ul>
+        </div>
+
+        <div class="skills-card skill-group">
+          <h3 class="h4" data-i18n="sk4_t">Backend y datos</h3>
+          <ul class="tag-list">
+            <li class="tag">Node.js</li>
+            <li class="tag">Python</li>
+            <li class="tag" data-i18n="sk4_a">APIs REST</li>
+            <li class="tag" data-i18n="sk4_b">Tiempo real (SSE)</li>
+            <li class="tag">PostgreSQL</li>
+            <li class="tag">Drizzle ORM</li>
+            <li class="tag" data-i18n="sk4_c">Supabase (RLS, migraciones)</li>
+          </ul>
+        </div>
+
+        <div class="skills-card skill-group">
+          <h3 class="h4" data-i18n="sk5_t">Infraestructura y DevOps</h3>
+          <ul class="tag-list">
+            <li class="tag" data-i18n="sk5_a">VPS Linux</li>
+            <li class="tag">Docker</li>
+            <li class="tag">Coolify</li>
+            <li class="tag">Vercel</li>
+            <li class="tag" data-i18n="sk5_b">Dominios y DNS (Cloudflare)</li>
+            <li class="tag" data-i18n="sk5_c">Backups y restauración de PostgreSQL</li>
+            <li class="tag">GitHub Actions</li>
+            <li class="tag">Sentry</li>
+            <li class="tag">Vitest</li>
+          </ul>
+        </div>
+
+      </article>
+
+
+      <!-- CONTACTO -->
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title" data-i18n="contact_title">Contacto</h2>
+        </header>
+
+        <p class="contact-lead" data-i18n="contact_lead">Si querés charlar sobre un proyecto, una oportunidad de trabajo o una idea, escribime. Es la forma más directa de llegar a mí.</p>
+
+        <div class="contact-cards">
+
+          <a class="contact-card" href="mailto:lucianogp29@gmail.com">
+            <div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title" data-i18n="send_email">Escribime un mail</p>
+              <p class="contact-value">lucianogp29@gmail.com</p>
+            </div>
+          </a>
+
+          <a class="contact-card" href="https://www.linkedin.com/in/luciano-grosso13/" target="_blank" rel="noopener noreferrer">
+            <div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title">LinkedIn</p>
+              <p class="contact-value">linkedin.com/in/luciano-grosso13</p>
+            </div>
+          </a>
+
+          <a class="contact-card" href="https://github.com/LucianoGrosso13" target="_blank" rel="noopener noreferrer">
+            <div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title">GitHub</p>
+              <p class="contact-value">github.com/LucianoGrosso13</p>
+            </div>
+          </a>
+
+          <div class="contact-card">
+            <div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></div>
+            <div class="contact-info">
+              <p class="contact-title" data-i18n="location">Ubicación</p>
+              <p class="contact-value" data-i18n="location_value">Yerba Buena, Tucumán, Argentina</p>
+            </div>
+          </div>
+
+        </div>
+
+        <a class="btn" href="mailto:lucianogp29@gmail.com">
+          <svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>
+          <span data-i18n="send_email_btn">Enviar un mail</span>
+        </a>
+
+      </article>
+
+      <footer class="site-footer">
+        <p><span data-i18n="footer_a">Diseño basado en la plantilla</span> <a href="https://github.com/codewithsadee/vcard-personal-portfolio" target="_blank" rel="noopener noreferrer">vCard Personal Portfolio</a> <span data-i18n="footer_b">de codewithsadee (licencia MIT).</span></p>
+      </footer>
+
+    </div>
+
+  </main>
+
+  <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
