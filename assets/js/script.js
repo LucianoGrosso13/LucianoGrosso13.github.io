@@ -110,7 +110,7 @@ const EN = {
   d_w4: '<b>No physical deletes:</b> patients, appointments, medical records and invoices use soft deletes, and invoice changes are recorded in a history.',
   d_w5: '<b>Scheduling without overlaps:</b> free slots are computed from each doctor\'s availability, and a validation rule prevents overlapping appointments.',
   d_w6: '<b>Follow-up:</b> when an appointment is completed, a follow-up reminder is created according to the service, and new users receive an invitation by email.',
-  d_role: 'Fully responsible for the project: design, backend and frontend development, data model, automated testing and production deployment.',
+  d_role: 'Team project. My contribution: security and access control, integrity of sales, stock and cash register data, follow-up reminders, automated tests and production readiness.',
   v_lead: 'A phone-scam detector designed to run on the phone itself: it analyzes the call as it takes place, without sending the audio or the transcript to any server.',
   v_prob: 'In vishing (voice phishing), the caller pretends to be a bank, an agency or a relative so that the person reads out a code, hands over a password or transfers money during the call. To be useful, the warning must arrive in time and the conversation must not leave the phone.',
   v_w1: '<b>One recognizer per channel:</b> each person on the call is transcribed separately with Parakeet TDT 0.6B v3 (quantized, via sherpa-onnx). Phrases are segmented by energy, and Silero VAD is used only to filter out non-speech, since segmenting with Silero fragmented the phrases.',
