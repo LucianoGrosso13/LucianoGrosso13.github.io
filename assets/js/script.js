@@ -19,6 +19,7 @@ const EN = {
   location: 'Location',
   location_value: 'Yerba Buena, Tucumán, Argentina',
   download_cv: 'Download CV',
+  cv_href: './assets/CV_Luciano_Grosso_EN.pdf',
   nav_label: 'Sections',
   nav_about: 'About',
   nav_experience: 'Experience',
