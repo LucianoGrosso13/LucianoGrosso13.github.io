@@ -56,7 +56,7 @@ const EN = {
   lang1_t: 'Spanish',
   lang1_d: 'Native',
   lang2_t: 'English',
-  lang2_d: 'Advanced (Cambridge FCE, B2)',
+  lang2_d: 'B2 (Cambridge FCE)',
   lang2_p: 'With experience living in New Zealand (4 months) and the U.S. (3 months).',
   proj_eyebrow: 'Work',
   proj_title: 'Projects',
@@ -232,6 +232,48 @@ const EN = {
   h_arch: 'Architecture',
   h_links: 'Links',
   s_w7: '<b>Costs and margins:</b> recipes with real cost and margin per product and per sales channel. Business logic lives in pure functions with their own tests (Vitest).',
+  h_gallery: 'The system in action',
+  shots_label: 'Screenshots',
+  gs_video_label: 'Video: a night of work at Suki, from the order to closing the register',
+  gs_video: 'A full night in two and a half minutes: register, kitchen, web store, delivery, purchasing and closing. In Spanish, with English subtitles.',
+  gs1: 'Register: an order takes a few taps and goes to the kitchen once it is paid.',
+  gs1_alt: 'Register screen with the products, the current order and the latest orders',
+  gs2: 'Kitchen: real-time tickets, sorted by promised time.',
+  gs2_alt: 'Kitchen screen with tickets sorted by promised time and colored by delay',
+  gs3: 'Web store: menu, payment and live order tracking.',
+  gs3_alt: 'Web store on a phone in three steps: menu, details and payment, and order tracking',
+  gs4: 'Owner: sales by day and by channel, compared with the previous period.',
+  gs4_alt: 'Owner dashboard with sales by day, sales by channel, orders and average ticket',
+  gs_note: 'This is the real system with demo data: sales, prices, customers and suppliers are invented. The MercadoPago, ARCA, PedidosYa and WhatsApp connections are built and go live with the restaurant\'s own accounts.',
+  gd1: 'Schedule: the day\'s appointments by professional and status.',
+  gd1_alt: 'Day schedule with the time, patient, professional and status of each appointment',
+  gd2: 'Patient record: details, appointments and medical history, visible only to the doctor role.',
+  gd2_alt: 'Record of an invented patient with details, appointments and medical history',
+  gd3: 'Sales and register: invoices, payments and the open shift.',
+  gd3_alt: 'Sales and register screen with the open shift, invoices and their payment status',
+  gd4: 'Reminders: follow-up notices by WhatsApp or email, depending on the treatment.',
+  gd4_alt: 'List of follow-up reminders with their due date and buttons to notify by WhatsApp or email',
+  gd_note: 'Screenshots of a local copy with invented data: no patient, professional, appointment or amount is real.',
+  ge1: 'Purchasing: quotes read with AI and compared for review.',
+  ge1_alt: 'Comparison of supplier quotes read with AI',
+  ge2: 'Inventory: stock and movements.',
+  ge2_alt: 'Inventory list with stock and movements',
+  ge3: 'Accounting: double-entry journal entries and invoicing.',
+  ge3_alt: 'Double-entry journal entries',
+  ge4: 'Staff: attendance recorded by the time clock.',
+  ge4_alt: 'Staff clock-ins and attendance',
+  ge_note: 'Screenshots of a copy with invented data: no supplier, amount or employee is real.',
+  cv_suki: 'Suki web store on a phone',
+  cv_derma: 'DermaMED appointment schedule',
+  cv_v1: 'Call',
+  cv_v2: 'Transcript',
+  cv_v3: 'Turn-by-turn risk',
+  cv_v4: 'On the phone',
+  cv_v5: 'Timely warning',
+  cv_e1: 'Purchasing',
+  cv_e2: 'Inventory',
+  cv_e3: 'Accounting',
+  cv_e4: 'Staff',
   v_repo: 'Public repository on GitHub'
 };
 
@@ -290,6 +332,10 @@ function applyLang(lang) {
   });
 
   document.documentElement.lang = lang;
+  // subtítulos del video: el audio y los textos en pantalla están en español
+  document.querySelectorAll('video').forEach(function (video) {
+    Array.from(video.textTracks).forEach(function (track) { track.mode = track.language === lang ? 'showing' : 'disabled'; });
+  });
   document.title = meta.title;
   setMeta('meta[name="description"]', meta.description);
   setMeta('meta[property="og:title"]', meta.ogTitle);
@@ -390,6 +436,7 @@ document.querySelectorAll('dialog.detail').forEach(function (dialog) {
   // se cierra con Esc, con la X o con el fondo: si quedó la entrada del historial, se retira
   dialog.addEventListener('close', function () {
     openDialog = null;
+    dialog.querySelectorAll('video').forEach(function (video) { video.pause(); });
     if (history.state && history.state.detail) history.back();
   });
 });

@@ -288,7 +288,7 @@
             </li>
             <li class="tl-item">
               <h4 data-i18n="lang2_t">Inglés</h4>
-              <span class="tl-date" data-i18n="lang2_d">Avanzado (Cambridge FCE, B2)</span>
+              <span class="tl-date" data-i18n="lang2_d">B2 (Cambridge FCE)</span>
               <p data-i18n="lang2_p">Con experiencia en Nueva Zelanda (4 meses) y en EE. UU. (3 meses).</p>
             </li>
           </ol>
@@ -310,6 +310,10 @@
 
           <!-- ERP -->
           <li class="project-card">
+            <!-- Cuando haya capturas, reemplazar por: <img src="./assets/media/erp/portada.webp" width="800" height="500" loading="lazy" decoding="async" alt="…"> -->
+            <div class="project-cover project-cover-map" aria-hidden="true">
+              <span data-i18n="cv_e1">Compras</span><span data-i18n="cv_e2">Inventario</span><b>ERP</b><span data-i18n="cv_e3">Contabilidad</span><span data-i18n="cv_e4">Personal</span>
+            </div>
             <div class="project-body">
               <span class="badge" data-i18n="p1_badge">Empresa</span>
               <p class="project-cat" data-i18n="p1_c">Control Andina · 2025 – Presente</p>
@@ -326,6 +330,7 @@
 
           <!-- Suki -->
           <li class="project-card">
+            <div class="project-cover"><img src="./assets/media/suki/portada.webp" width="800" height="500" loading="lazy" decoding="async" alt="Tienda web de Suki en el celular" data-i18n-attrs="alt=cv_suki"></div>
             <div class="project-body">
               <span class="badge" data-i18n="p2_badge">Freelance</span>
               <p class="project-cat" data-i18n="p2_c">Para un cliente · 2026</p>
@@ -342,6 +347,7 @@
 
           <!-- DermaMED -->
           <li class="project-card">
+            <div class="project-cover"><img src="./assets/media/dermamed/portada.webp" width="800" height="500" loading="lazy" decoding="async" alt="Agenda de turnos de DermaMED" data-i18n-attrs="alt=cv_derma"></div>
             <div class="project-body">
               <span class="badge" data-i18n="p3_badge">En producción</span>
               <p class="project-cat" data-i18n="p3_c">Consultorio dermatológico</p>
@@ -358,6 +364,9 @@
 
           <!-- Tesis -->
           <li class="project-card">
+            <div class="project-cover project-cover-map" aria-hidden="true">
+              <span data-i18n="cv_v1">Llamada</span><span data-i18n="cv_v2">Transcripción</span><b data-i18n="cv_v3">Riesgo turno a turno</b><span data-i18n="cv_v4">En el teléfono</span><span data-i18n="cv_v5">Aviso a tiempo</span>
+            </div>
             <div class="project-body">
               <span class="badge" data-i18n="p4_badge">Tesis</span>
               <p class="project-cat" data-i18n="p4_c">Proyecto Final Integrador, UNSTA · 2026</p>
@@ -531,6 +540,33 @@
         <h3 class="detail-title" id="erp-title" data-i18n="p1_t">ERP web a medida</h3>
         <p class="detail-lead" data-i18n="e_lead">Plataforma única para la gestión de compras, inventario, contabilidad y personal de una empresa minero-industrial, con lectura de documentos asistida por IA y una única regla de permisos para toda la aplicación.</p>
 
+        <!-- GALERÍA DEL ERP: lista para activar.
+             1. Copiar en assets/media/erp/ las capturas compras.webp, inventario.webp, contabilidad.webp y personal.webp (1600×1000).
+             2. Borrar estas tres líneas de instrucciones y la línea «FIN GALERÍA DEL ERP». Los textos en inglés ya están en script.js (ge*).
+        <section class="detail-sec" aria-labelledby="erp-gal">
+          <h4 id="erp-gal" data-i18n="h_gallery">El sistema en funcionamiento</h4>
+          <ul class="shots" tabindex="0" aria-label="Capturas de pantalla" data-i18n-attrs="aria-label=shots_label">
+            <li><figure>
+              <a href="./assets/media/erp/compras.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/compras.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Comparación de cotizaciones de proveedores leídas con IA" data-i18n-attrs="alt=ge1_alt"></a>
+              <figcaption data-i18n="ge1">Compras: cotizaciones leídas con IA y comparadas para revisar.</figcaption>
+            </figure></li>
+            <li><figure>
+              <a href="./assets/media/erp/inventario.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/inventario.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Listado de inventario con existencias y movimientos" data-i18n-attrs="alt=ge2_alt"></a>
+              <figcaption data-i18n="ge2">Inventario: existencias y movimientos.</figcaption>
+            </figure></li>
+            <li><figure>
+              <a href="./assets/media/erp/contabilidad.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/contabilidad.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Asientos contables de partida doble" data-i18n-attrs="alt=ge3_alt"></a>
+              <figcaption data-i18n="ge3">Contabilidad: asientos de partida doble y facturación.</figcaption>
+            </figure></li>
+            <li><figure>
+              <a href="./assets/media/erp/personal.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/personal.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Fichadas y asistencia del personal" data-i18n-attrs="alt=ge4_alt"></a>
+              <figcaption data-i18n="ge4">Personal: asistencia registrada desde el reloj.</figcaption>
+            </figure></li>
+          </ul>
+          <p class="shots-note" data-i18n="ge_note">Capturas de una copia con datos inventados: ningún proveedor, importe ni empleado es real.</p>
+        </section>
+        FIN GALERÍA DEL ERP -->
+
         <section class="detail-sec">
           <h4 data-i18n="h_problem">El problema</h4>
           <p data-i18n="e_prob">La empresa operaba con sistemas aislados, planillas de Excel, pedidos por WhatsApp y registros de asistencia en pendrive. Cada proceso se gestionaba en una herramienta distinta, sin una visión común ni trazabilidad.</p>
@@ -588,6 +624,36 @@
         <h3 class="detail-title" id="suki-title" data-i18n="p2_t">Suki Sushi — sistema de gestión gastronómica</h3>
         <p class="detail-lead" data-i18n="s_lead">Plataforma integral para un local de sushi: pedidos por varios canales, cocina en tiempo real, cobros, facturación y control de costos. Proyecto freelance, desarrollado a medida del cliente.</p>
 
+        <section class="detail-sec" aria-labelledby="suki-gal">
+          <h4 id="suki-gal" data-i18n="h_gallery">El sistema en funcionamiento</h4>
+          <figure class="shot-video">
+            <video controls playsinline preload="none" width="1280" height="720" poster="./assets/media/suki/recorrido.webp" aria-label="Video: recorrido por una noche de trabajo en Suki, del pedido al cierre de caja" data-i18n-attrs="aria-label=gs_video_label">
+              <source src="./assets/media/suki/recorrido.mp4" type="video/mp4">
+              <track kind="subtitles" srclang="en" label="English" src="./assets/media/suki/recorrido.en.vtt">
+            </video>
+            <figcaption data-i18n="gs_video">Una noche completa en dos minutos y medio: caja, cocina, tienda web, reparto, compras y cierre.</figcaption>
+          </figure>
+          <ul class="shots" tabindex="0" aria-label="Capturas de pantalla" data-i18n-attrs="aria-label=shots_label">
+            <li><figure>
+              <a href="./assets/media/suki/caja.webp" target="_blank" rel="noopener"><img src="./assets/media/suki/caja.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pantalla de caja con los productos, el pedido en curso y los últimos pedidos" data-i18n-attrs="alt=gs1_alt"></a>
+              <figcaption data-i18n="gs1">Caja: el pedido se arma con pocos toques y pasa a cocina al cobrarlo.</figcaption>
+            </figure></li>
+            <li><figure>
+              <a href="./assets/media/suki/cocina.webp" target="_blank" rel="noopener"><img src="./assets/media/suki/cocina.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pantalla de cocina con las comandas ordenadas por hora prometida y coloreadas según la demora" data-i18n-attrs="alt=gs2_alt"></a>
+              <figcaption data-i18n="gs2">Cocina: comandas en tiempo real, ordenadas por hora prometida.</figcaption>
+            </figure></li>
+            <li><figure>
+              <a href="./assets/media/suki/tienda.webp" target="_blank" rel="noopener"><img src="./assets/media/suki/tienda.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Tienda web en el celular en tres pasos: carta, datos y pago, y seguimiento del pedido" data-i18n-attrs="alt=gs3_alt"></a>
+              <figcaption data-i18n="gs3">Tienda web: carta, pago y seguimiento del pedido en vivo.</figcaption>
+            </figure></li>
+            <li><figure>
+              <a href="./assets/media/suki/dueno.webp" target="_blank" rel="noopener"><img src="./assets/media/suki/dueno.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Panel del dueño con ventas por día, ventas por canal, pedidos y ticket promedio" data-i18n-attrs="alt=gs4_alt"></a>
+              <figcaption data-i18n="gs4">Dueño: ventas por día y por canal, con la comparación del período anterior.</figcaption>
+            </figure></li>
+          </ul>
+          <p class="shots-note" data-i18n="gs_note">Es el sistema real con datos de demostración: ventas, precios, clientes y proveedores son inventados. Las conexiones con MercadoPago, ARCA, PedidosYa y WhatsApp están desarrolladas y se activan con las cuentas del local.</p>
+        </section>
+
         <section class="detail-sec">
           <h4 data-i18n="h_problem">El problema</h4>
           <p data-i18n="s_prob">El local necesitaba un sistema propio para tomar pedidos con rapidez por distintos canales, enviarlos al instante a cocina y cobrar, facturar y cerrar caja sin planillas adicionales, además de conocer el costo real y el margen de cada producto. El sistema se desarrolló para la apertura del local y actualmente se prueba con datos de demostración.</p>
@@ -641,6 +707,29 @@
       <div class="detail-body">
         <h3 class="detail-title" id="derma-title" data-i18n="p3_t">DermaMED — gestión de consultorio</h3>
         <p class="detail-lead" data-i18n="d_lead">Sistema de gestión para un consultorio dermatológico, actualmente en producción, que reemplazó las agendas en papel.</p>
+
+        <section class="detail-sec" aria-labelledby="derma-gal">
+          <h4 id="derma-gal" data-i18n="h_gallery">El sistema en funcionamiento</h4>
+          <ul class="shots" tabindex="0" aria-label="Capturas de pantalla" data-i18n-attrs="aria-label=shots_label">
+            <li><figure>
+              <a href="./assets/media/dermamed/agenda.webp" target="_blank" rel="noopener"><img src="./assets/media/dermamed/agenda.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Agenda del día con la hora, el paciente, el profesional y el estado de cada turno" data-i18n-attrs="alt=gd1_alt"></a>
+              <figcaption data-i18n="gd1">Agenda: turnos del día por profesional y estado.</figcaption>
+            </figure></li>
+            <li><figure>
+              <a href="./assets/media/dermamed/paciente.webp" target="_blank" rel="noopener"><img src="./assets/media/dermamed/paciente.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Ficha de una paciente inventada con sus datos, turnos e historia clínica" data-i18n-attrs="alt=gd2_alt"></a>
+              <figcaption data-i18n="gd2">Ficha del paciente: datos, turnos e historia clínica, visible solo para el rol médico.</figcaption>
+            </figure></li>
+            <li><figure>
+              <a href="./assets/media/dermamed/ventas.webp" target="_blank" rel="noopener"><img src="./assets/media/dermamed/ventas.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Pantalla de ventas y caja con el turno abierto, los comprobantes y su estado de pago" data-i18n-attrs="alt=gd3_alt"></a>
+              <figcaption data-i18n="gd3">Ventas y caja: comprobantes, pagos y turno de caja abierto.</figcaption>
+            </figure></li>
+            <li><figure>
+              <a href="./assets/media/dermamed/recordatorios.webp" target="_blank" rel="noopener"><img src="./assets/media/dermamed/recordatorios.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Lista de recordatorios de control con la fecha de vencimiento y botones para avisar por WhatsApp o email" data-i18n-attrs="alt=gd4_alt"></a>
+              <figcaption data-i18n="gd4">Recordatorios: avisos de control por WhatsApp o email según el tratamiento.</figcaption>
+            </figure></li>
+          </ul>
+          <p class="shots-note" data-i18n="gd_note">Capturas de una copia local con datos inventados: ningún paciente, profesional, turno ni importe es real.</p>
+        </section>
 
         <section class="detail-sec">
           <h4 data-i18n="h_problem">El problema</h4>
