@@ -62,7 +62,7 @@ const EN = {
   proj_eyebrow: 'Work',
   proj_title: 'Projects',
   proj_hint: 'Each project covers the problem, the technical decisions, the architecture, my role and the technologies.',
-  see_detail: 'See details',
+  see_detail: 'See details', see_video: 'Watch video',
   p1_badge: 'Company',
   p1_c: 'Control Andina · 2025 – Present',
   p1_t: 'Custom web ERP',
