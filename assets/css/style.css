@@ -215,6 +215,10 @@ body:has(dialog.detail[open]) { overflow: hidden; }
 /* Galería: video + capturas en fila que se desliza. Para sumar una captura, agregar un <li> igual a los demás. */
 .shot-video { margin-bottom: 18px; }
 .shot-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line-2); border-radius: var(--radius); }
+.shots-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.shots-tabs button { padding: 8px 14px; font-size: 13.5px; font-weight: 600; line-height: 1.5; color: var(--muted); background: var(--surface); border: 1px solid var(--line-2); border-radius: 8px; transition: .15s; }
+.shots-tabs button:hover { color: var(--text); border-color: var(--ink); }
+.shots-tabs button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
 .detail-sec ul.shots { display: flex; gap: 14px; max-width: none; margin: 0 -18px; padding: 0 18px 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 18px; overscroll-behavior-x: contain; }
 .detail-sec ul.shots li { flex: 0 0 90%; padding: 0; scroll-snap-align: start; }
 .detail-sec ul.shots li::before { display: none; }

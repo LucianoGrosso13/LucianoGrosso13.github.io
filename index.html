@@ -539,25 +539,55 @@
 
         <section class="detail-sec" aria-labelledby="erp-gal">
           <h4 id="erp-gal" data-i18n="h_gallery">El sistema en funcionamiento</h4>
+          <div class="shots-tabs" role="group" aria-label="Módulos" data-i18n-attrs="aria-label=shots_mods">
+            <button type="button" data-shots="general" aria-pressed="true" data-i18n="gt1">Vista general</button>
+            <button type="button" data-shots="obras" aria-pressed="false" data-i18n="gt2">Compras y obras</button>
+            <button type="button" data-shots="conta" aria-pressed="false" data-i18n="gt3">Contabilidad</button>
+            <button type="button" data-shots="flota" aria-pressed="false" data-i18n="gt4">Flota y personal</button>
+          </div>
           <ul class="shots" tabindex="0" aria-label="Capturas de pantalla" data-i18n-attrs="aria-label=shots_label">
-            <li><figure>
+            <li data-group="general"><figure>
+              <a href="./assets/media/erp/inicio.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/inicio.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Grilla de módulos: Compras, Inventario, Contabilidad, Proyectos, Contactos, RRHH, Flota y Administración" data-i18n-attrs="alt=ge5_alt"></a>
+              <figcaption data-i18n="ge5">Inicio: los ocho módulos del sistema, con lo que hay pendiente en compras e inventario.</figcaption>
+            </figure></li>
+            <li data-group="general"><figure>
+              <a href="./assets/media/erp/celular.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/celular.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Tres pantallas de celular: saldo y gastos de una persona, carga de un gasto con foto, y rendiciones con herramientas a cargo" data-i18n-attrs="alt=ge6_alt"></a>
+              <figcaption data-i18n="ge6">En el celular: cada persona carga sus gastos con la foto del comprobante y sigue su saldo.</figcaption>
+            </figure></li>
+            <li data-group="obras" hidden><figure>
               <a href="./assets/media/erp/compras.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/compras.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Comparación de cotizaciones de tres proveedores, producto por producto, con el proveedor elegido y el ahorro" data-i18n-attrs="alt=ge1_alt"></a>
               <figcaption data-i18n="ge1">Compras: cotizaciones comparadas producto por producto, listas para revisar y aprobar.</figcaption>
             </figure></li>
-            <li><figure>
+            <li data-group="obras" hidden><figure>
               <a href="./assets/media/erp/inventario.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/inventario.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Inicio de Inventario con accesos rápidos, herramientas a cargo de personas y productos bajo el mínimo" data-i18n-attrs="alt=ge2_alt"></a>
               <figcaption data-i18n="ge2">Inventario: herramientas a cargo de cada persona y productos bajo el mínimo.</figcaption>
             </figure></li>
-            <li><figure>
+            <li data-group="obras" hidden><figure>
+              <a href="./assets/media/erp/obra.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/obra.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Ficha de una obra con ventas, compras, margen y una tabla de presupuesto, costo real y desvío por categoría" data-i18n-attrs="alt=ge7_alt"></a>
+              <figcaption data-i18n="ge7">Proyectos: resultado de la obra y presupuesto contra costo real, por categoría.</figcaption>
+            </figure></li>
+            <li data-group="conta" hidden><figure>
               <a href="./assets/media/erp/contabilidad.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/contabilidad.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Listado de asientos contables con el debe y el haber de cada uno" data-i18n-attrs="alt=ge3_alt"></a>
               <figcaption data-i18n="ge3">Contabilidad: asientos de partida doble generados desde facturas, pagos y cobros.</figcaption>
             </figure></li>
-            <li><figure>
+            <li data-group="conta" hidden><figure>
+              <a href="./assets/media/erp/flujo-caja.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/flujo-caja.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Flujo de caja semanal con saldo inicial, ingresos, egresos y saldo proyectado" data-i18n-attrs="alt=ge8_alt"></a>
+              <figcaption data-i18n="ge8">Contabilidad: flujo de caja proyectado a 13 semanas desde el saldo de tesorería.</figcaption>
+            </figure></li>
+            <li data-group="conta" hidden><figure>
+              <a href="./assets/media/erp/balance.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/balance.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Balance de sumas y saldos con el debe, el haber y el saldo de cada cuenta" data-i18n-attrs="alt=ge9_alt"></a>
+              <figcaption data-i18n="ge9">Contabilidad: balance de sumas y saldos por cuenta, con descarga a planilla.</figcaption>
+            </figure></li>
+            <li data-group="flota" hidden><figure>
+              <a href="./assets/media/erp/flota.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/flota.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Flota con alertas de vencimientos, resumen de vehículos y listado por provincia" data-i18n-attrs="alt=ge10_alt"></a>
+              <figcaption data-i18n="ge10">Flota: alertas de papeles, matafuegos y licencias vencidos o por vencer.</figcaption>
+            </figure></li>
+            <li data-group="flota" hidden><figure>
               <a href="./assets/media/erp/personal.webp" target="_blank" rel="noopener"><img src="./assets/media/erp/personal.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Planilla mensual de asistencia con las horas de cada persona por día" data-i18n-attrs="alt=ge4_alt"></a>
               <figcaption data-i18n="ge4">Personal: horas por día según el reloj, con faltas, enfermedad y correcciones a mano.</figcaption>
             </figure></li>
           </ul>
-          <p class="shots-note" data-i18n="ge_note">Capturas de una copia con datos inventados: ningún proveedor, importe ni empleado es real.</p>
+          <p class="shots-note" data-i18n="ge_note">Capturas de una copia con datos inventados: ningún proveedor, obra, banco, vehículo, importe ni empleado es real.</p>
         </section>
 
         <section class="detail-sec">

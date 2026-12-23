@@ -234,6 +234,7 @@ const EN = {
   s_w7: '<b>Costs and margins:</b> recipes with real cost and margin per product and per sales channel. Business logic lives in pure functions with their own tests (Vitest).',
   h_gallery: 'The system in action',
   shots_label: 'Screenshots',
+  shots_mods: 'Modules',
   gs_video_label: 'Video: a night of work at Suki, from the order to closing the register',
   gs_video: 'A full night in two and a half minutes: register, kitchen, web store, delivery, purchasing and closing. In Spanish, with English subtitles.',
   gs1: 'Register: an order takes a few taps and goes to the kitchen once it is paid.',
@@ -262,7 +263,23 @@ const EN = {
   ge3_alt: 'List of journal entries with the debit and credit of each one',
   ge4: 'Staff: hours per day from the time clock, with absences, sick leave and manual corrections.',
   ge4_alt: 'Monthly attendance sheet with each person\'s hours per day',
-  ge_note: 'Screenshots of a copy with invented data: no supplier, amount or employee is real.',
+  ge5: 'Home: the system\'s eight modules, with what is pending in purchasing and inventory.',
+  ge5_alt: 'Module grid: Purchasing, Inventory, Accounting, Projects, Contacts, HR, Fleet and Administration',
+  ge6: 'On the phone: each person logs expenses with a photo of the receipt and tracks their balance.',
+  ge6_alt: 'Three phone screens: a person\'s balance and expenses, logging an expense with a photo, and monthly reports with assigned tools',
+  ge7: 'Projects: job results and budget versus actual cost, by category.',
+  ge7_alt: 'Project page with sales, purchases, margin and a table of budget, actual cost and variance by category',
+  ge8: 'Accounting: cash flow projected 13 weeks ahead from the treasury balance.',
+  ge8_alt: 'Weekly cash flow with opening balance, income, expenses and projected balance',
+  ge9: 'Accounting: trial balance by account, with spreadsheet download.',
+  ge9_alt: 'Trial balance with the debit, credit and balance of each account',
+  ge10: 'Fleet: alerts for vehicle documents, fire extinguishers and licenses that have expired or are about to.',
+  ge10_alt: 'Fleet page with expiration alerts, a vehicle summary and a list by province',
+  gt1: 'Overview',
+  gt2: 'Purchasing and projects',
+  gt3: 'Accounting',
+  gt4: 'Fleet and staff',
+  ge_note: 'Screenshots of a copy with invented data: no supplier, project, bank, vehicle, amount or employee is real.',
   cv_suki: 'Suki web store on a phone',
   cv_derma: 'DermaMED appointment schedule',
   cv_v1: 'Call',
@@ -435,6 +452,17 @@ document.querySelectorAll('dialog.detail').forEach(function (dialog) {
     openDialog = null;
     dialog.querySelectorAll('video').forEach(function (video) { video.pause(); });
     if (history.state && history.state.detail) history.back();
+  });
+});
+
+// galería por módulo: cada botón deja a la vista solo las capturas de su grupo
+document.querySelectorAll('.shots-tabs button').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    const tabs = btn.parentElement;
+    const shots = tabs.nextElementSibling;
+    tabs.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+    shots.querySelectorAll('li').forEach(function (li) { li.hidden = li.dataset.group !== btn.dataset.shots; });
+    shots.scrollLeft = 0;
   });
 });
 
