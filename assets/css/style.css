@@ -216,6 +216,8 @@ body:has(dialog.detail[open]) { overflow: hidden; }
 /* Video de cada proyecto en su detalle. */
 .shot-video { margin-bottom: 18px; }
 .shot-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line-2); border-radius: var(--radius); }
+.shot { margin-bottom: 18px; }
+.shot img { display: block; width: 100%; height: auto; background: var(--surface-3); border: 1px solid var(--line-2); border-radius: var(--radius); }
 .detail-sec figcaption { margin-top: 8px; font-size: 13.5px; color: var(--muted); line-height: 1.5; }
 .detail-sec p.shots-note { margin-top: 12px; font-size: 13.5px; color: var(--muted); }
 
