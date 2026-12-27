@@ -195,6 +195,7 @@
             <li><b data-i18n="feat3_t">DermaMED</b><span data-i18n="feat3_d">Gestión de consultorio en producción: turnos, historias clínicas por rol y caja.</span></li>
             <li><b data-i18n="feat4_t">Tesis · detección de vishing</b><span data-i18n="feat4_d">Detector de estafas telefónicas con reconocedor de voz y modelos locales.</span></li>
             <li><b data-i18n="feat5_t">Lazo · compras en cuotas sobre Solana</b><span data-i18n="feat5_d">Planes en cuotas con garante y liquidación flexible en Rust (Anchor) y Next.js.</span></li>
+            <li><b data-i18n="feat6_t">SCARA · gemelo digital de un brazo robótico</b><span data-i18n="feat6_d">Simulación en Webots con firmware en C++, programa de control web y protocolo propio.</span></li>
           </ul>
           <a class="more-link" href="#projects" data-i18n="feat_link">Ver todos los proyectos →</a>
         </section>
@@ -406,6 +407,26 @@
                   <span data-i18n="see_detail">Ver detalle</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>
                 </button>
                 <a class="btn btn-ghost card-video" href="./lazo/"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="see_video">Ver video</span></a>
+              </div>
+            </div>
+          </li>
+
+          <!-- SCARA -->
+          <li class="project-card">
+            <div class="project-cover"><img src="./assets/media/scara/portada.webp" width="800" height="500" loading="lazy" decoding="async" alt="Brazo robótico SCARA simulado en Webots" data-i18n-attrs="alt=cv_scara"></div>
+            <div class="project-body">
+              <span class="badge" data-i18n="p6_badge">Universidad</span>
+              <p class="project-cat" data-i18n="p6_c">Trabajo final de Gemelos digitales, UNSTA · Proyecto en equipo · 2026</p>
+              <h3 data-i18n="p6_t">SCARA — gemelo digital de un brazo robótico</h3>
+              <p data-i18n="p6_d">Simulación en Webots de un brazo de cuatro ejes que todavía no está construido. Desde el navegador se mueve el robot, se graban puntos y se reproducen trayectorias, y se pueden provocar fallas para ver cómo responde. El firmware en C++ que corre en la simulación también compila para el Arduino UNO.</p>
+              <ul class="tags">
+                <li class="tag">C++</li><li class="tag">Python</li><li class="tag">Webots</li><li class="tag">Arduino</li><li class="tag">TCP/IP</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="more" data-open-detail="scara" aria-haspopup="dialog">
+                  <span data-i18n="see_detail">Ver detalle</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </button>
+                <a class="btn btn-ghost card-video" href="https://github.com/mateoantenucci/SCARA" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="see_code">Ver código</span></a>
               </div>
             </div>
           </li>
@@ -898,6 +919,75 @@
           <h4 data-i18n="h_tech">Tecnologías</h4>
           <ul class="tags">
             <li class="tag">Rust</li><li class="tag">Anchor</li><li class="tag">Solana</li><li class="tag">LiteSVM</li><li class="tag">Codama</li><li class="tag">Next.js (App Router)</li><li class="tag">TypeScript</li><li class="tag">Tailwind CSS</li><li class="tag">Vitest</li><li class="tag">Playwright</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- SCARA -->
+  <dialog class="detail" id="detail-scara" aria-labelledby="scara-title">
+    <div class="detail-inner">
+      <div class="detail-head">
+        <p class="project-cat" data-i18n="p6_c">Trabajo final de Gemelos digitales, UNSTA · Proyecto en equipo · 2026</p>
+        <button type="button" class="close-btn" data-close-detail autofocus aria-label="Cerrar" data-i18n-attrs="aria-label=close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="detail-body">
+        <h3 class="detail-title" id="scara-title" data-i18n="p6_t">SCARA — gemelo digital de un brazo robótico</h3>
+        <p class="detail-lead" data-i18n="c_lead">Gemelo digital de un brazo robótico SCARA: permite manejarlo, enseñarle recorridos y ensayar fallas antes de que exista el robot.</p>
+
+        <section class="detail-sec" aria-labelledby="scara-gal">
+          <h4 id="scara-gal" data-i18n="h_shots">Capturas</h4>
+          <figure class="shot">
+            <img src="./assets/media/scara/webots.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Brazo SCARA simulado: torre gris, brazo rojo, antebrazo azul y herramienta verde" data-i18n-attrs="alt=gc_1_alt">
+            <figcaption data-i18n="gc_1">El brazo en Webots, armado con las piezas del diseño original en SolidWorks.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="./assets/media/scara/programa.webp" width="1600" height="852" loading="lazy" decoding="async" alt="Programa de control del SCARA con la tabla de puntos de una trayectoria" data-i18n-attrs="alt=gc_2_alt">
+            <figcaption data-i18n="gc_2">El programa de control durante una reproducción: los puntos grabados y, a la derecha, la posición que estima el firmware junto a la simulada. En español.</figcaption>
+          </figure>
+          <p class="shots-note" data-i18n="gc_note">El robot no está construido: los valores de motores, masas y límites son provisionales, y el firmware todavía no se probó en una placa real.</p>
+        </section>
+
+        <section class="detail-sec">
+          <h4 data-i18n="h_problem">El problema</h4>
+          <p data-i18n="c_prob">La cátedra tenía el diseño del brazo en SolidWorks, pero no el robot, ni un programa para manejarlo, ni un protocolo de comunicación. Además, el diseño no lleva encoders: el firmware calcula la posición contando los pasos que ordena y, si un motor pierde alguno, no se entera. Hacía falta un modelo que permitiera ver ese comportamiento sin tener el robot.</p>
+        </section>
+
+        <section class="detail-sec">
+          <h4 data-i18n="h_what">Decisiones técnicas</h4>
+          <ul>
+            <li data-i18n="c_w1"><b>Un solo firmware para la simulación y la placa:</b> el núcleo en C++ se comunica con el hardware a través de seis operaciones, y solo esa capa cambia entre Webots y el Arduino UNO. Compilado para el UNO ocupa el 50 % de la memoria de programa y el 63 % de la RAM.</li>
+            <li data-i18n="c_w2"><b>Protocolo propio, <code>scara/1</code>:</b> texto por TCP, con una línea por mensaje y solo números enteros. Las mismas 24 conversaciones de prueba se aplican al firmware y al programa de control. Si el firmware deja de recibir mensajes durante un segundo, frena el robot.</li>
+            <li data-i18n="c_w3"><b>Motores que pueden perder pasos:</b> los de Webots son ideales, así que los motores paso a paso se modelaron aparte, con su curva de par y velocidad. Los sensores Hall fijan la referencia al arrancar y permiten detectar los pasos perdidos.</li>
+            <li data-i18n="c_w4"><b>Revisión completa antes de mover:</b> el programa valida toda la trayectoria (límites, alcance, velocidades, posición del codo y choques con la torre, la base o el suelo). Si algo no pasa, el robot no se mueve y se explica el motivo.</li>
+            <li data-i18n="c_w5"><b>Fallas a pedido:</b> un canal separado, exclusivo de la simulación, provoca pérdida de pasos, sensores trabados, cortes de conexión, reinicios y choques. El sistema tiene 208 pruebas automáticas y una campaña de diez ensayos en Webots.</li>
+          </ul>
+        </section>
+
+        <section class="detail-sec">
+          <h4 data-i18n="h_arch">Arquitectura</h4>
+          <figure class="arch" role="img" aria-label="Diagrama del SCARA: el navegador se conecta con el programa de control en Python, que habla por TCP con el firmware en C++ dentro de Webots; el firmware mueve los motores simulados y la física del brazo." data-i18n-attrs="aria-label=dg_scara_label">
+            <div class="arch-node wide"><span class="arch-ic"><svg class="i" aria-hidden="true"><use href="#i-monitor"/></svg></span><div class="arch-tx"><b data-i18n="ar_scara_1">Navegador</b><span class="arch-d" data-i18n="ar_scara_2">teclado, puntos y trayectorias</span></div></div><div class="arch-down"></div><div class="arch-node core"><span class="arch-ic"><svg class="i" aria-hidden="true"><use href="#i-cpu"/></svg></span><div class="arch-tx"><b data-i18n="ar_scara_3">Programa de control</b><span class="arch-d" data-i18n="ar_scara_4">Python · cinemática, planificación y validación</span></div><div class="arch-chips"><span>TCP</span><span>scara/1</span></div></div><div class="arch-down"></div><div class="arch-zone"><div class="arch-zh"><b>Webots</b><span class="arch-note" data-i18n="ar_scara_5">dentro de la simulación</span></div><div class="arch-node wide"><span class="arch-ic"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></span><div class="arch-tx"><b>Firmware</b><span class="arch-d" data-i18n="ar_scara_6">C++ · el mismo código compila para el Arduino UNO</span></div></div><div class="arch-down"></div><div class="arch-node wide"><span class="arch-ic"><svg class="i" aria-hidden="true"><use href="#i-activity"/></svg></span><div class="arch-tx"><b data-i18n="ar_scara_7">Motores y sensores Hall</b><span class="arch-d" data-i18n="ar_scara_8">pasos, par disponible y fallas</span></div></div><div class="arch-down"></div><div class="arch-node wide"><span class="arch-ic"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg></span><div class="arch-tx"><b data-i18n="ar_scara_9">Brazo y entorno</b><span class="arch-d" data-i18n="ar_scara_10">articulaciones, contactos y obstáculos</span></div></div></div>
+          </figure>
+        </section>
+
+        <section class="detail-sec">
+          <h4 data-i18n="h_role">Rol</h4>
+          <p data-i18n="c_role">Trabajo final de Gemelos digitales (Seminario I, Ingeniería en Informática, UNSTA). Integrantes: Albarracín Ignacio, Antenucci Mateo, Grosso Luciano y Villalobo Evaristo. Mi aporte: los ensayos físicos en Webots (choques, empujones y robot movido a mano), la campaña de validación en macOS y el informe final, con la documentación del protocolo.</p>
+        </section>
+
+        <section class="detail-sec">
+          <h4 data-i18n="h_links">Enlaces</h4>
+          <ul>
+            <li><a class="ext-link" href="https://github.com/mateoantenucci/SCARA" target="_blank" rel="noopener noreferrer" data-i18n="v_repo">Repositorio público en GitHub</a></li>
+          </ul>
+        </section>
+
+        <section class="detail-sec">
+          <h4 data-i18n="h_tech">Tecnologías</h4>
+          <ul class="tags">
+            <li class="tag">C++</li><li class="tag">Python</li><li class="tag">JavaScript</li><li class="tag">Webots</li><li class="tag">Arduino UNO</li><li class="tag">TCP/IP</li><li class="tag">SolidWorks → STL</li>
           </ul>
         </section>
       </div>
